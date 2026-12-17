@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 736" width="844" height="736" role="img" aria-labelledby="pdTitle pdDesc">
+  <title id="pdTitle">PixelDiet interactive menu</title>
+  <desc id="pdDesc">A Windows PowerShell window running the PixelDiet menu: OpenCode Desktop is picked, 67% zoom is chosen, and OpenCode launches at the new zoom.</desc>
+  <defs>
+    <clipPath id="pdClip"><rect x="20" y="20" width="804" height="696" rx="14"/></clipPath>
+    <filter id="pdShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <radialGradient id="pdGlow" cx="0.85" cy="0.05" r="0.8">
+      <stop offset="0" stop-color="#5bd1d7" stop-opacity="0.13"/>
+      <stop offset="0.55" stop-color="#5bd1d7" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#5bd1d7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#pdShadow)">
+    <rect x="20" y="20" width="804" height="696" rx="14" fill="#0b1016" stroke="#2b3440" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#pdClip)">
+    <rect x="20" y="20" width="804" height="696" fill="#0b1016"/>
+    <rect x="20" y="20" width="804" height="44" fill="#10161e"/>
+    <line x1="20" y1="64" x2="824" y2="64" stroke="#222b36" stroke-width="1"/>
+    <rect x="20" y="20" width="804" height="696" fill="url(#pdGlow)"/>
+    <circle cx="44" cy="42.0" r="6" fill="#ff5f57"/>
+    <circle cx="64" cy="42.0" r="6" fill="#febc2e"/>
+    <circle cx="84" cy="42.0" r="6" fill="#28c840"/>
+    <text x="422.0" y="46" text-anchor="middle" font-family="'Cascadia Mono','JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" fill="#8b949e">pixeldiet.ps1 &#8212; Windows PowerShell</text>
+  </g>
+  <g font-family="'Cascadia Mono','JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14.5" xml:space="preserve">
+    <text x="38" y="98"><tspan fill="#5bd1d7" font-weight="500">&#160;&#160;&#160;____&#160;&#160;&#160;___&#160;&#160;__&#160;&#160;__&#160;&#160;_____&#160;&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;____&#160;&#160;&#160;&#160;___&#160;&#160;&#160;_____&#160;&#160;&#160;_____</tspan></text>
+    <text x="38" y="118"><tspan fill="#5bd1d7" font-weight="500">&#160;&#160;|&#160;&#160;_&#160;\&#160;|_&#160;_|&#160;\&#160;\/&#160;/&#160;|&#160;____|&#160;|&#160;|&#160;&#160;&#160;&#160;&#160;|&#160;&#160;_&#160;\&#160;&#160;|_&#160;_|&#160;|&#160;____|&#160;|_&#160;&#160;&#160;_|</tspan></text>
+    <text x="38" y="138"><tspan fill="#5bd1d7" font-weight="500">&#160;&#160;|&#160;|_)&#160;|&#160;&#160;|&#160;|&#160;&#160;&#160;\&#160;&#160;/&#160;&#160;|&#160;&#160;_|&#160;&#160;&#160;|&#160;|&#160;&#160;&#160;&#160;&#160;|&#160;|&#160;|&#160;|&#160;&#160;|&#160;|&#160;&#160;|&#160;&#160;_|&#160;&#160;&#160;&#160;&#160;|&#160;|</tspan></text>
+    <text x="38" y="158"><tspan fill="#5bd1d7" font-weight="500">&#160;&#160;|&#160;&#160;__/&#160;&#160;&#160;|&#160;|&#160;&#160;&#160;/&#160;&#160;\&#160;&#160;|&#160;|___&#160;&#160;|&#160;|___&#160;&#160;|&#160;|_|&#160;|&#160;&#160;|&#160;|&#160;&#160;|&#160;|___&#160;&#160;&#160;&#160;|&#160;|</tspan></text>
+    <text x="38" y="178"><tspan fill="#5bd1d7" font-weight="500">&#160;&#160;|_|&#160;&#160;&#160;&#160;&#160;|___|&#160;/_/\_\&#160;|_____|&#160;|_____|&#160;|____/&#160;&#160;|___|&#160;|_____|&#160;&#160;&#160;|_|</tspan></text>
+    <text x="38" y="198"><tspan fill="#6e7681" font-weight="400">&#160;&#160;make&#160;big&#160;UIs&#160;fit&#160;small&#160;screens&#160;&#160;-&#160;&#160;v0.1.0</tspan></text>
+    <text x="38" y="238"><tspan fill="#e6edf3" font-weight="bold">&#160;&#160;Pick&#160;an&#160;app</tspan></text>
+    <text x="38" y="278"><tspan fill="#5bd1d7" font-weight="bold">&#160;&#160;1&#160;&#160;</tspan><tspan fill="#e6edf3" font-weight="400">OpenCode&#160;Desktop&#160;&#160;</tspan><tspan fill="#6e7681" font-weight="400">built-in&#160;zoom</tspan></text>
+    <text x="38" y="298"><tspan fill="#5bd1d7" font-weight="bold">&#160;&#160;2&#160;&#160;</tspan><tspan fill="#e6edf3" font-weight="400">Discord&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#6e7681" font-weight="400">launch&#160;flag</tspan></text>
+    <text x="38" y="318"><tspan fill="#5bd1d7" font-weight="bold">&#160;&#160;3&#160;&#160;</tspan><tspan fill="#e6edf3" font-weight="400">Brave&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#6e7681" font-weight="400">launch&#160;flag</tspan></text>
+    <text x="38" y="338"><tspan fill="#5bd1d7" font-weight="bold">&#160;&#160;4&#160;&#160;</tspan><tspan fill="#e6edf3" font-weight="400">Edge&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#6e7681" font-weight="400">launch&#160;flag</tspan></text>
+    <text x="38" y="378"><tspan fill="#6e7681" font-weight="400">&#160;&#160;Type&#160;a&#160;number,&#160;or&#160;a&#160;path&#160;to&#160;any&#160;Electron/Chromium&#160;.exe.</tspan></text>
+    <text x="38" y="418"><tspan fill="#c9d1d9" font-weight="400">&#160;&#160;App:&#160;</tspan><tspan fill="#f0f6fc" font-weight="bold">1</tspan></text>
+    <text x="38" y="458"><tspan fill="#e6edf3" font-weight="bold">&#160;&#160;Pick&#160;a&#160;scale</tspan></text>
+    <text x="38" y="498"><tspan fill="#5bd1d7" font-weight="400">&#160;&#160;1&#160;&#160;90%&#160;&#160;</tspan><tspan fill="#8b949e" font-weight="400">a&#160;little&#160;more&#160;room</tspan></text>
+    <text x="38" y="518"><tspan fill="#5bd1d7" font-weight="400">&#160;&#160;2&#160;&#160;80%&#160;&#160;</tspan><tspan fill="#8b949e" font-weight="400">recommended&#160;for&#160;720p</tspan></text>
+    <text x="38" y="538"><tspan fill="#5bd1d7" font-weight="400">&#160;&#160;3&#160;&#160;75%&#160;&#160;</tspan><tspan fill="#8b949e" font-weight="400">small&#160;but&#160;sharp</tspan></text>
+    <text x="38" y="558"><tspan fill="#5bd1d7" font-weight="400">&#160;&#160;4&#160;&#160;67%&#160;&#160;</tspan><tspan fill="#8b949e" font-weight="400">tiny</tspan></text>
+    <text x="38" y="578"><tspan fill="#5bd1d7" font-weight="400">&#160;&#160;5&#160;&#160;50%&#160;&#160;</tspan><tspan fill="#8b949e" font-weight="400">microscope</tspan></text>
+    <text x="38" y="618"><tspan fill="#c9d1d9" font-weight="400">&#160;&#160;Scale&#160;(1-5,&#160;or&#160;type&#160;one&#160;like&#160;0.8)&#160;[2]:&#160;</tspan><tspan fill="#f0f6fc" font-weight="bold">4</tspan></text>
+    <text x="38" y="658"><tspan fill="#c9d1d9" font-weight="400">&#160;&#160;Launch&#160;OpenCode&#160;Desktop&#160;now?&#160;[Y/n]:&#160;</tspan><tspan fill="#f0f6fc" font-weight="bold">y</tspan></text>
+    <text x="38" y="678"><tspan fill="#56d364" font-weight="400">&#160;&#160;[ok]&#160;OpenCode&#160;zoomLevel:&#160;0.8&#160;-&gt;&#160;0.67</tspan></text>
+    <text x="38" y="698"><tspan fill="#56d364" font-weight="400">&#160;&#160;[ok]&#160;Launched&#160;OpenCode&#160;Desktop&#160;at&#160;67%&#160;zoom.</tspan></text>
+  </g>
+</svg>
